@@ -1,0 +1,8 @@
+{
+  "versionCode": 21,
+  "versionName": "1.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/sanatowhite/version_check/main/sanato-diary-v1.8.0-code21-release.apk",
+  "sha256": "805541ebce0b682256019c0c8bb8e66c0741662106162ce13107c52e2902aa82",
+  "releaseNotes": "v1.8.0 更新内容：\n- 端上离线语音转写回归：sherpa-onnx 升级到 2.0.3，引擎（约 40MB AAR）与模型（约 239MB）全部按需下载，APK 体积不增加；设置页可下载/查看就绪状态，下载失败自动退回云端\n- 新增 DeepSeek 写作：deepseek-chat / deepseek-reasoner\n- 新增按「供应商 + 模型」的月度美元额度，默认每个模型 $2.00，超限直接拒绝并提示；每月 1 号自动重置\n- compileSdk / targetSdk 均升级到 37（Android 17）\n- 包含 1.7.0 的分享导入重写、看图删除、性能与稳定性修复",
+  "force": false
+}
