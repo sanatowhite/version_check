@@ -1,0 +1,8 @@
+{
+  "versionCode": 76,
+  "versionName": "1.28.2",
+  "apkUrl": "https://raw.githubusercontent.com/sanatowhite/version_check/main/baichuan-v1.28.2-code76-release.apk",
+  "sha256": "29d70894cd3f3114656b828f86c5c17d340e82f25973b044210c1274e1d95451",
+  "releaseNotes": "v1.28.2 更新内容\n- 修复 Android 14 及以上系统点「立即升级」时 App 闪退：更新库现在会声明系统要求的下载权限",
+  "force": false
+}

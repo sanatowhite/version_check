@@ -1,0 +1,8 @@
+{
+  "versionCode": 22,
+  "versionName": "1.8.1",
+  "apkUrl": "https://raw.githubusercontent.com/sanatowhite/version_check/main/sanato-diary-v1.8.1-code22-release.apk",
+  "sha256": "52c387195eca8ac45a99f178e89203dee9b5c6d005dc862bcc53282e9d463437",
+  "releaseNotes": "v1.8.1 更新内容：\n- 修复 Android 14+ 上点应用内「立即更新」闪退：SDK updatechecker 1.7.1 在 manifest 中声明 android.permission.DOWNLOAD_WITHOUT_NOTIFICATION（隐藏下载在 API 34+ 的硬性要求），升级入口恢复正常\n- SDK 依赖统一升到 com.github.sanatowhite.sdk:*:1.7.1\n- 1.7.0 / 1.8.0 用户需手动安装一次 1.8.1，之后应用内升级即可正常使用",
+  "force": false
+}
