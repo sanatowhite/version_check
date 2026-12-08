@@ -2,7 +2,7 @@
   "versionCode": 300,
   "versionName": "0.3.0",
   "apkUrl": "https://raw.githubusercontent.com/sanatowhite/version_check/main/agentone-v0.3.0-code300-release.apk",
-  "sha256": "dbce8ffe5c8b1f31a318a1a073eccba27f08abcd0e2b8a947c177e3cbd49b7b4",
-  "releaseNotes": "0.3.0：IM 通道打通。手机可以直接和 Power 对话——Slack 承载或直连（填 Hub 地址，SSE 推送、轮询兜底），消息在手机上加密、服务端解密后交给 agent。新增：发送回执（已发送 → 已送达）、连通状态灯、每条消息时间与跨天分隔、未读徽标与系统通知、历史持久化、前台服务常驻（离开页面也能收到回复）。iOS 同步接入同一套协议。",
+  "sha256": "0d9a15af6c879344608ff284f12f4f6c354ee11297dd6ed29daf8d31d7bd90f5",
+  "releaseNotes": "0.3.0：IM 通道打通。手机可直接和 Power 对话——Slack 承载或直连（填 Hub 地址，SSE 推送、轮询兜底），消息在手机上加密、服务端解密后交给 agent。新增：发送回执（已发送 → 已送达）、连通状态灯、每条消息时间与跨天分隔、未读徽标与系统通知、历史持久化、前台服务常驻。iOS 同步接入同一套协议。",
   "force": false
 }
